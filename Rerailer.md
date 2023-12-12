@@ -1,0 +1,3 @@
+The automatic rerailing script was derived from Metrostroi's code, but takes into account the very different circumstances, namely the track gauge and the fact that we're using more than two bogeys. The only thing that has been hardcoded for now is the axle count. Cars upwards from six to eight axles are supported at present. If you want to make a train using MPLR as a base, you need to set ``self.AxleCount`` so that the rerailer knows what to expect.
+
+If you're a player, simply run ``mplr_rerail`` via the console in order to trigger it.
